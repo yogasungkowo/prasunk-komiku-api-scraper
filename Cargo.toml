@@ -1,0 +1,19 @@
+[package]
+name = "prasunk-komiku-api-scraper"
+version = "0.1.0"
+edition = "2024"
+description = "REST API scraper untuk website komiku.org menggunakan Rust, Axum, Reqwest, dan Scraper"
+
+[dependencies]
+axum = "0.8"
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "gzip", "deflate", "brotli", "rustls-tls"] }
+scraper = "0.22"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tower-http = { version = "0.6", features = ["cors", "trace"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+url = "2"
+thiserror = "2"
+dotenvy = "0.15"
